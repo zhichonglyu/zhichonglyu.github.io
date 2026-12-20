@@ -5699,4 +5699,33 @@ Lipton, Z. C., &amp; Steinhardt, J. (2019). Troubling Trends in Machine Learning
         <tag>FRL</tag>
       </tags>
   </entry>
+  <entry>
+    <title>Research | What does a corporate AI investment measure actually count?</title>
+    <url>/posts/3a5d418f/</url>
+    <content><![CDATA[下载全文（作者接受稿PDF） · 期刊正式版（DOI）
+全文为经同行评审后接受的作者稿，非出版社排版版，按CC BY-NC-ND 4.0分享。
+中文解读如果企业年报里出现了“软件”“服务器”或“系统”，这些支出是不是AI投资？对于基于财报附注和关键词构造的指标，答案取决于两件事：哪些资产名称被匹配，以及哪些附注从一开始就被纳入。
+我和Dan Liu在《Finance Research Letters》发表的一篇论文，用2010—2024年A股上市公司的621,677条资产项目年度记录，核查了CSMAR企业AI投资字段的公开构造规则。我们按资产名称所提供的证据区分一般IT、自动化、AI专用资本与非技术资产，并用独立的人工盲审检验分类。
+第一个结果是识别范围比名字宽。 将公开关键词规则应用于指定附注中的年度新增项目后，按新增金额算，被标记金额中94.4%属于一般IT，0.08%属于AI专用资本。这个分母是规则标记出来的年度新增金额，不是全部企业AI支出，也不等于直接拆分数据库的存量字段。
+第二个结果是关键词更精细也不能弥补附注遗漏。 以论文根据资产名称识别出的全部AI专用新增金额为分母，98.2%位于原规则未读取的两张附注：在建工程和开发支出。在原有两张附注上加入30个核心AI词，AI专用新增金额的召回率按表中精度仍为1.7%（表3）。先选对信息来源，再优化词表，是这篇论文最容易迁移到其他测量任务的经验。
+如果你正在使用此类指标，可以先做三个检查： ①核对字段衡量的是年末余额还是当年新增；②把一般IT、自动化与AI专用项目分开；③做AI漂绿研究时，分别检查披露端与行动端的测量，避免把一般IT投入直接解释为AI行动。这个字段仍可用来刻画更宽泛的信息技术资本；我们的结果也不意味着没有识别到AI专用资产的企业就没有使用AI。招聘、服务采购和专利等证据分别对应不同的研究对象。
+论文链接： 出版社页面 · DOI
+
+English summaryBefore using a corporate AI investment measure, check which accounting schedules it reads.
+Dan Liu and I audited the documented rule behind CSMAR’s corporate AI investment field using 621,677 asset item-year records from Chinese listed firms. Applied to annual additions, the rule flagged an amount that was 94.4% general IT and 0.08% AI-specific. With a different denominator, 98.2% of the AI-specific additions identified by our classification sat in two schedules the rule does not read: construction in progress and development expenditure.
+The distinction matters for research on AI adoption and AI washing. A broader keyword list cannot recover records from schedules that are never read. The database field can still be useful as a measure of broader IT capital; the paper explains how to distinguish that use from measuring AI-specific capital.
+Finance Research Letters | https://doi.org/10.1016/j.frl.2026.111136
+Download the full author accepted manuscript (PDF).
+Citation and BibTeXLiu, D., &amp; Lyu, Z. (2027).Old wine in new bottles? What a widely used measure of corporate AI investment counts and what it misses. Finance Research Letters, 115, 111136. https://doi.org/10.1016/j.frl.2026.111136
+@article&#123;LiuLyu2027AIMeasurement,  author  = &#123;Liu, Dan and Lyu, Zhichong&#125;,  title   = &#123;Old wine in new bottles? What a widely used measure of corporate &#123;AI&#125; investment counts and what it misses&#125;,  journal = &#123;Finance Research Letters&#125;,  year    = &#123;2027&#125;,  volume  = &#123;115&#125;,  pages   = &#123;111136&#125;,  doi     = &#123;10.1016/j.frl.2026.111136&#125;&#125;
+]]></content>
+      <categories>
+        <category>Journal</category>
+      </categories>
+      <tags>
+        <tag>AI</tag>
+        <tag>Corporate Finance</tag>
+        <tag>Measurement</tag>
+      </tags>
+  </entry>
 </search>
